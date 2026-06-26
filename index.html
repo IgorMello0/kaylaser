@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kay Laser Clinic - Estética Avançada em São José do Rio Preto</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Kay Laser Clinic - Estética Avançada e Depilação a Laser em São José do Rio Preto. Protocolos exclusivos com o laser Soprano Ice, sob a supervisão da Biomédica Dra. Yasmim Pereira Martins.">
+    <meta name="keywords" content="depilação a laser, clínica de estética, são josé do rio preto, black peel, clareamento íntimo, yasmim pereira, soprano ice">
+    <meta name="author" content="Kay Laser Clinic">
+
+    <!-- Open Graph / WhatsApp Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kaylaser.com.br/">
+    <meta property="og:title" content="Kay Laser Clinic - Estética Avançada em São José do Rio Preto">
+    <meta property="og:description" content="Protocolos exclusivos de estética avançada e depilação a laser com tecnologia de ponta e máximo conforto.">
+    <meta property="og:image" content="assets/Logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/logo-vertical-clean.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/logo-vertical-clean.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kay-bg': '#faf7f2',
+                        'kay-text': '#98807a',
+                        'kay-detail': '#d7b6b1',
+                        'kay-accent': '#aedceb',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Open Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px; /* Compensa a altura do header fixo */
+        }
+        body {
+            background-color: #faf7f2;
+            color: #98807a;
+            overflow-x: hidden;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(250, 247, 242, 0.7), rgba(250, 247, 242, 0.7)), url('https://images.unsplash.com/photo-1519415510236-855906a1b263?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            border-color: #aedceb;
+            transform: translateY(-5px);
+        }
+        /* Scroll reveal animation class */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #faf7f2; }
+        ::-webkit-scrollbar-thumb { background: #d7b6b1; border-radius: 10px; }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-kay-bg/90 backdrop-blur-md shadow-sm border-b border-kay-detail/30 transition-all duration-300" id="header">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center">
+                <img src="assets/logo-horizontal-clean.png" alt="Kay Laser Clinic Logo" class="h-14 mr-3">
+            </a>
+            <nav class="hidden md:flex space-x-8 text-kay-text">
+                <a href="#inicio" class="hover:text-kay-accent transition-colors font-semibold uppercase text-xs tracking-widest">Início</a>
+                <a href="#sobre" class="hover:text-kay-accent transition-colors font-semibold uppercase text-xs tracking-widest">Sobre Nós</a>
+                <a href="#resultados" class="hover:text-kay-accent transition-colors font-semibold uppercase text-xs tracking-widest">Resultados</a>
+                <a href="#servicos" class="hover:text-kay-accent transition-colors font-semibold uppercase text-xs tracking-widest">Serviços</a>
+                <a href="#tecnologia" class="hover:text-kay-accent transition-colors font-semibold uppercase text-xs tracking-widest">Tecnologia</a>
+                <a href="#contato" class="hover:text-kay-accent transition-colors font-semibold uppercase text-xs tracking-widest">Contato</a>
+            </nav>
+            <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20na%20Kay%20Laser%20Clinic." target="_blank" class="hidden md:block bg-kay-detail text-white px-6 py-2 rounded-full font-semibold hover:bg-kay-accent transition-all shadow-md">
+                Agendar Avaliação
+            </a>
+            <button id="mobile-menu-button" class="md:hidden text-kay-text focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-kay-bg shadow-lg absolute w-full left-0 top-full p-4 border-t border-kay-detail">
+            <a href="#inicio" class="block py-3 hover:text-kay-accent font-semibold">Início</a>
+            <a href="#sobre" class="block py-3 hover:text-kay-accent font-semibold">Sobre Nós</a>
+            <a href="#resultados" class="block py-3 hover:text-kay-accent font-semibold">Resultados</a>
+            <a href="#servicos" class="block py-3 hover:text-kay-accent font-semibold">Serviços</a>
+            <a href="#tecnologia" class="block py-3 hover:text-kay-accent font-semibold">Tecnologia</a>
+            <a href="#contato" class="block py-3 hover:text-kay-accent font-semibold">Contato</a>
+            <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20na%20Kay%20Laser%20Clinic." target="_blank" class="block mt-2 bg-kay-detail text-white py-3 rounded-full text-center font-bold">Agendar Avaliação</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-bg h-screen flex items-center relative pt-20">
+        <div class="container mx-auto px-4 relative z-10 text-center md:text-left">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold text-kay-text mb-4 leading-tight">
+                Beleza que <br class="hidden md:block"> vem do <span class="text-kay-detail italic">cuidado.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-kay-text mb-8 md:max-w-xl font-light">
+                Descubra a melhor versão de si mesma na Kay Laser Clinic. Tratamentos de alta performance em um ambiente exclusivo no bairro Boa Vista.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20na%20Kay%20Laser%20Clinic." target="_blank" class="bg-kay-detail text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-kay-accent transition-all shadow-lg transform hover:-translate-y-1">
+                    Agende sua Avaliação
+                </a>
+                <a href="#servicos" class="border-2 border-kay-detail text-kay-text px-10 py-4 rounded-full font-bold text-lg hover:bg-kay-detail hover:text-white transition-all">
+                    Nossos Serviços
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnologia Section (Equipamento em destaque) -->
+    <section id="tecnologia" class="py-24 bg-white reveal">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 order-2 lg:order-1">
+                    <div class="relative">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 bg-kay-accent rounded-full opacity-20 blur-3xl"></div>
+                        <img src="assets/soprano-ice.png" alt="Soprano Ice - Kay Laser Clinic" class="rounded-3xl shadow-2xl relative z-10 w-full max-w-md mx-auto transform hover:scale-105 transition-transform duration-500">
+                        <div class="absolute -bottom-6 -right-6 bg-kay-detail text-white p-6 rounded-2xl shadow-xl z-20">
+                            <p class="text-3xl font-bold">Soprano Ice</p>
+                            <p class="text-sm font-light">Triple Wavelength</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 order-1 lg:order-2">
+                    <span class="text-kay-accent font-bold tracking-widest uppercase text-sm mb-4 block">Exclusividade Kay Laser</span>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-kay-text mb-8">
+                        Potência e Precisão com <span class="text-kay-detail">Soprano Ice</span>
+                    </h2>
+                    <p class="text-lg text-kay-text/80 mb-8 leading-relaxed">
+                        Nossa clínica conta com o Soprano Ice, uma plataforma de laser com tecnologia <strong>triple wavelength</strong> (Alexandrite + Diodo + Nd:YAG), ideal para todos os fototipos — incluindo peles morenas e negras.
+                    </p>
+
+                    <!-- Ponteira 532nm -->
+                    <div class="mb-6 p-5 bg-kay-bg/60 rounded-2xl border border-kay-detail/15">
+                        <h4 class="font-bold text-kay-text text-sm uppercase tracking-widest mb-3">
+                            <span class="text-kay-accent">●</span> Ponteira 532 nm (KTP)
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Manchas superficiais</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Sardas e efélides</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Melanose solar</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Clareamento íntimo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ponteira 1064nm -->
+                    <div class="mb-6 p-5 bg-kay-bg/60 rounded-2xl border border-kay-detail/15">
+                        <h4 class="font-bold text-kay-text text-sm uppercase tracking-widest mb-3">
+                            <span class="text-kay-detail">●</span> Ponteira 1064 nm (Nd:YAG)
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Pigmentos profundos</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Melasma</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Rejuvenescimento (Laser Toning)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-kay-text/80 text-sm">Remoção de tatuagem</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vantagem destaque -->
+                    <div class="flex items-center space-x-3 bg-kay-accent/15 p-4 rounded-xl border border-kay-accent/20">
+                        <svg class="w-6 h-6 text-kay-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <span class="text-kay-text font-semibold text-sm">Segura para fototipos III, IV, V e VI — ideal para peles morenas e negras</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados Antes e Depois -->
+    <section id="resultados" class="py-24 reveal">
+        <div class="container mx-auto px-4">
+            <div class="mb-16">
+                <span class="text-kay-accent font-bold tracking-widest uppercase text-sm mb-4 block">— Resultados</span>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-kay-text mb-2">Resultados que <br><span class="text-kay-detail italic">renovam</span></h2>
+                <p class="text-kay-text/70 mt-4 text-lg font-light">Arraste para comparar. Pele mais lisa, uniforme e cuidada.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 - Axilas -->
+                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white">
+                    <div class="ba-slider relative w-full h-[420px] overflow-hidden cursor-col-resize select-none" data-slider="1">
+                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Antes</span>
+                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Depois</span>
+                        <!-- Before -->
+                        <div class="absolute inset-0 z-10" style="background: linear-gradient(180deg, #c9a89e 0%, #d4a99c 40%, #c89b90 70%, #b8877c 100%);"></div>
+                        <!-- After (clipped) -->
+                        <div class="ba-after absolute inset-0 z-20" style="background: linear-gradient(180deg, #e8d5cf 0%, #f0ddd6 40%, #eddad4 70%, #e5cfc8 100%); clip-path: inset(0 0 0 50%);"></div>
+                        <!-- Slider handle -->
+                        <div class="ba-handle absolute top-0 bottom-0 z-30 flex items-center" style="left: 50%;">
+                            <div class="w-0.5 h-full bg-white/80"></div>
+                            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center border-2 border-kay-detail/30">
+                                <svg class="w-5 h-5 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 text-center">
+                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">Axilas</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Pernas -->
+                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white">
+                    <div class="ba-slider relative w-full h-[420px] overflow-hidden cursor-col-resize select-none" data-slider="2">
+                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Antes</span>
+                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Depois</span>
+                        <div class="absolute inset-0 z-10" style="background: linear-gradient(180deg, #c4968c 0%, #d1a396 40%, #cfa092 70%, #c09080 100%);"></div>
+                        <div class="ba-after absolute inset-0 z-20" style="background: linear-gradient(180deg, #eedcd6 0%, #f5e4de 40%, #f2dfda 70%, #ebd5ce 100%); clip-path: inset(0 0 0 50%);"></div>
+                        <div class="ba-handle absolute top-0 bottom-0 z-30 flex items-center" style="left: 50%;">
+                            <div class="w-0.5 h-full bg-white/80"></div>
+                            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center border-2 border-kay-detail/30">
+                                <svg class="w-5 h-5 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 text-center">
+                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">Pernas</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Buço -->
+                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white">
+                    <div class="ba-slider relative w-full h-[420px] overflow-hidden cursor-col-resize select-none" data-slider="3">
+                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Antes</span>
+                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Depois</span>
+                        <div class="absolute inset-0 z-10" style="background: linear-gradient(180deg, #c7a199 0%, #d5a89e 40%, #d0a295 70%, #bf9184 100%);"></div>
+                        <div class="ba-after absolute inset-0 z-20" style="background: linear-gradient(180deg, #ecdad4 0%, #f3e1db 40%, #f0ddd8 70%, #e9d3cc 100%); clip-path: inset(0 0 0 50%);"></div>
+                        <div class="ba-handle absolute top-0 bottom-0 z-30 flex items-center" style="left: 50%;">
+                            <div class="w-0.5 h-full bg-white/80"></div>
+                            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center border-2 border-kay-detail/30">
+                                <svg class="w-5 h-5 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 text-center">
+                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">Buço</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center text-kay-text/50 text-sm mt-8 italic">* Resultados podem variar de acordo com cada paciente. Fotos meramente ilustrativas.</p>
+        </div>
+    </section>
+
+    <!-- Serviços Grid -->
+    <section id="servicos" class="py-24 reveal">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-kay-accent font-bold tracking-widest uppercase text-sm mb-2 block">Especialidades</span>
+                <h2 class="text-4xl font-serif font-bold text-kay-text mb-4">Nossos Tratamentos</h2>
+                <div class="w-24 h-1 bg-kay-accent mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Depilação -->
+                <div class="service-card bg-white p-10 rounded-3xl border border-kay-detail/20 hover:border-kay-accent transition-all duration-300 shadow-sm flex flex-col justify-between h-full transform hover:-translate-y-1">
+                    <div>
+                        <div class="text-kay-accent mb-6">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold mb-4 text-kay-text">Depilação a Laser</h3>
+                        <p class="text-kay-text/80 leading-relaxed mb-6">Liberte-se dos pelos com tecnologia de ponta, de forma segura, praticamente indolor e eficaz para todos os fototipos de pele.</p>
+                    </div>
+                    <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Depilação%20a%20Laser%20na%20Kay%20Laser%20Clinic." target="_blank" class="inline-flex items-center justify-center bg-kay-bg hover:bg-kay-detail hover:text-white text-kay-text px-6 py-3 rounded-full font-bold text-sm tracking-wide transition-all border border-kay-detail/30">
+                        Quero Saber Mais
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+                <!-- Íntimo -->
+                <div class="service-card bg-white p-10 rounded-3xl border border-kay-detail/20 hover:border-kay-accent transition-all duration-300 shadow-sm flex flex-col justify-between h-full transform hover:-translate-y-1">
+                    <div>
+                        <div class="text-kay-accent mb-6">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold mb-4 text-kay-text">Clareamento Íntimo</h3>
+                        <p class="text-kay-text/80 leading-relaxed mb-6">Recupere sua autoestima e bem-estar com nossos protocolos e tratamentos exclusivos voltados para rejuvenescimento e clareamento íntimo.</p>
+                    </div>
+                    <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Clareamento%20Íntimo%20na%20Kay%20Laser%20Clinic." target="_blank" class="inline-flex items-center justify-center bg-kay-bg hover:bg-kay-detail hover:text-white text-kay-text px-6 py-3 rounded-full font-bold text-sm tracking-wide transition-all border border-kay-detail/30">
+                        Quero Saber Mais
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+                <!-- Facial -->
+                <div class="service-card bg-white p-10 rounded-3xl border border-kay-detail/20 hover:border-kay-accent transition-all duration-300 shadow-sm flex flex-col justify-between h-full transform hover:-translate-y-1">
+                    <div>
+                        <div class="text-kay-accent mb-6">
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold mb-4 text-kay-text">Black Peel</h3>
+                        <p class="text-kay-text/80 leading-relaxed mb-6">O tratamento queridinho das famosas para fechamento de poros, controle de oleosidade e uma renovação celular profunda e imediata.</p>
+                    </div>
+                    <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Black%20Peel%20na%20Kay%20Laser%20Clinic." target="_blank" class="inline-flex items-center justify-center bg-kay-bg hover:bg-kay-detail hover:text-white text-kay-text px-6 py-3 rounded-full font-bold text-sm tracking-wide transition-all border border-kay-detail/30">
+                        Quero Saber Mais
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais Section -->
+    <section class="py-24 bg-white reveal">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-kay-accent font-bold tracking-widest uppercase text-sm mb-2 block">Diferenciais</span>
+                <h2 class="text-4xl font-serif font-bold text-kay-text mb-4">Por que escolher a Kay Laser?</h2>
+                <div class="w-24 h-1 bg-kay-accent mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center p-8 bg-kay-bg/40 rounded-3xl border border-kay-detail/10 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-kay-detail/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-kay-text mb-2">Segurança Garantida</h3>
+                    <p class="text-sm text-kay-text/70 leading-relaxed">Procedimentos realizados com total atenção à biossegurança e com supervisão biomédica qualificada.</p>
+                </div>
+                <div class="text-center p-8 bg-kay-bg/40 rounded-3xl border border-kay-detail/10 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-kay-detail/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 9.172V5L8 4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-kay-text mb-2">Tecnologia de Ponta</h3>
+                    <p class="text-sm text-kay-text/70 leading-relaxed">Laser Soprano Ice Triple Wavelength, oferecendo tratamentos rápidos, indolores e eficazes.</p>
+                </div>
+                <div class="text-center p-8 bg-kay-bg/40 rounded-3xl border border-kay-detail/10 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-kay-detail/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-kay-text mb-2">Foco no Paciente</h3>
+                    <p class="text-sm text-kay-text/70 leading-relaxed">Consulta estética detalhada com protocolos totalmente adaptados para as suas necessidades.</p>
+                </div>
+                <div class="text-center p-8 bg-kay-bg/40 rounded-3xl border border-kay-detail/10 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-kay-detail/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-kay-text mb-2">Ambiente Exclusivo</h3>
+                    <p class="text-sm text-kay-text/70 leading-relaxed">Consultório acolhedor no bairro Boa Vista, planejado para o seu conforto, privacidade e relaxamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-24 bg-kay-detail/10 reveal">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-kay-accent/30 rounded-3xl -z-10"></div>
+                        <img src="assets/dra-yasmim.jpeg" alt="Dra. Yasmim Pereira Martins" class="rounded-[2.5rem] shadow-2xl w-full object-cover h-[450px]">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <span class="text-kay-accent font-bold tracking-widest uppercase text-sm mb-4 block">Quem Somos</span>
+                    <h2 class="text-4xl font-serif font-bold text-kay-text mb-6">Expertise em Dermoestética Avançada</h2>
+                    <p class="text-lg text-kay-text/80 mb-6 italic leading-relaxed">
+                        "Mais do que estética, promovemos a saúde da sua pele e a sua autoestima."
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mb-8">
+                        Fundada pela Biomédica **Yasmim Pereira Martins**, a Kay Laser Clinic nasceu para unir ciência, bem-estar e tecnologia de ponta. Nossa especialista é pós-graduada e dedicada a entregar resultados reais com máxima segurança.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4 p-5 bg-white rounded-2xl shadow-sm border-l-4 border-kay-detail">
+                            <div>
+                                <p class="font-bold text-kay-text uppercase text-sm tracking-widest">Dra. Yasmim Pereira Martins</p>
+                                <p class="text-xs text-kay-text/60 font-semibold mt-1">Biomédica Esteta</p>
+                                <p class="text-sm text-gray-600 mt-2">Especialista pós-graduada em tratamentos a laser de alta performance e procedimentos dermoestéticos avançados.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="py-24 bg-kay-bg reveal">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-kay-accent font-bold tracking-widest uppercase text-sm mb-2 block">Depoimentos</span>
+                <h2 class="text-4xl font-serif font-bold text-kay-text mb-4">O que dizem nossas clientes</h2>
+                <div class="w-24 h-1 bg-kay-accent mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-kay-detail/10 relative">
+                    <div class="text-kay-detail text-6xl font-serif absolute -top-4 left-6">“</div>
+                    <p class="text-gray-600 italic mb-6 pt-4 relative z-10 leading-relaxed">
+                        "O resultado da depilação a laser com o Soprano Ice superou minhas expectativas! É praticamente indolor e nas primeiras sessões já vi uma diferença absurda. A Dra. Yasmim é muito atenciosa e dedicada."
+                    </p>
+                    <div class="border-t border-gray-100 pt-4 flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-kay-detail/30 rounded-full flex items-center justify-center font-bold text-kay-text">M</div>
+                        <div>
+                           <h4 class="font-bold text-kay-text text-sm">Mariana Silva</h4>
+                           <p class="text-xs text-gray-400">Cliente de Laser Corporal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-kay-detail/10 relative">
+                    <div class="text-kay-detail text-6xl font-serif absolute -top-4 left-6">“</div>
+                    <p class="text-gray-600 italic mb-6 pt-4 relative z-10 leading-relaxed">
+                        "O tratamento de Black Peel na Kay Laser deixou minha pele maravilhosa e os poros super fechados para o meu casamento. Ambiente acolhedor e atendimento nota 10!"
+                    </p>
+                    <div class="border-t border-gray-100 pt-4 flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-kay-detail/30 rounded-full flex items-center justify-center font-bold text-kay-text">A</div>
+                        <div>
+                           <h4 class="font-bold text-kay-text text-sm">Amanda Souza</h4>
+                           <p class="text-xs text-gray-400">Cliente de Estética Facial</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-kay-detail/10 relative">
+                    <div class="text-kay-detail text-6xl font-serif absolute -top-4 left-6">“</div>
+                    <p class="text-gray-600 italic mb-6 pt-4 relative z-10 leading-relaxed">
+                        "Já tinha feito depilação em outras clínicas, mas o atendimento e cuidado da Dra. Yasmim e o conforto desse laser Soprano Ice são incomparáveis. Indico para todas as minhas amigas."
+                    </p>
+                    <div class="border-t border-gray-100 pt-4 flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-kay-detail/30 rounded-full flex items-center justify-center font-bold text-kay-text">C</div>
+                        <div>
+                           <h4 class="font-bold text-kay-text text-sm">Camila Rodrigues</h4>
+                           <p class="text-xs text-gray-400">Cliente desde 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato / Rodapé -->
+    <section id="contato" class="py-24 bg-white reveal">
+        <div class="container mx-auto px-4 text-center">
+            <img src="assets/logo-vertical-clean.png" alt="Logo" class="h-24 mx-auto mb-8">
+            <h2 class="text-4xl font-serif font-bold text-kay-text mb-8">Estamos esperando você</h2>
+            <p class="text-xl text-kay-text font-light mb-12">Rua Tiradentes, 2449 - Boa Vista, São José do Rio Preto - SP</p>
+            
+            <div class="flex flex-wrap justify-center gap-8 mb-16">
+                <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20na%20Kay%20Laser%20Clinic." target="_blank" class="flex items-center space-x-3 bg-kay-accent/20 px-8 py-4 rounded-full text-kay-text font-bold hover:bg-kay-accent transition-all shadow-sm">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+                    <span>(17) 98186-7394</span>
+                </a>
+                <div class="flex items-center space-x-3 bg-kay-accent/20 px-8 py-4 rounded-full text-kay-text font-bold">
+                    <svg class="w-6 h-6 text-kay-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <span>Seg-Sex: 8h às 18h | Sáb: 8h às 17h</span>
+                </div>
+            </div>
+
+            <div class="pt-12 border-t border-kay-detail/20">
+                <p class="text-sm text-kay-text font-light tracking-widest uppercase">© 2024 Kay Laser Clinic | São José do Rio Preto</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/5517981867394?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20na%20Kay%20Laser%20Clinic." target="_blank" class="fixed bottom-10 right-10 z-50 bg-[#25D366] text-white p-5 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center group">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-3 transition-all duration-300 font-bold whitespace-nowrap">Agendar agora</span>
+    </a>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when links are clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('py-2', 'shadow-lg');
+                header.classList.remove('py-4', 'shadow-sm');
+            } else {
+                header.classList.add('py-4', 'shadow-sm');
+                header.classList.remove('py-2', 'shadow-lg');
+            }
+        });
+
+        // Intersection Observer for scroll animations
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOnScroll = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Trigger only once
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach(element => {
+            revealOnScroll.observe(element);
+        });
+
+        // Before/After Slider
+        document.querySelectorAll('.ba-slider').forEach(slider => {
+            let isDragging = false;
+
+            function updateSlider(clientX) {
+                const rect = slider.getBoundingClientRect();
+                let x = clientX - rect.left;
+                x = Math.max(0, Math.min(x, rect.width));
+                const percent = (x / rect.width) * 100;
+
+                const afterEl = slider.querySelector('.ba-after');
+                const handleEl = slider.querySelector('.ba-handle');
+                afterEl.style.clipPath = `inset(0 0 0 ${percent}%)`;
+                handleEl.style.left = `${percent}%`;
+            }
+
+            slider.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                updateSlider(e.clientX);
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging) {
+                    e.preventDefault();
+                    updateSlider(e.clientX);
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                isDragging = false;
+            });
+
+            // Touch support
+            slider.addEventListener('touchstart', (e) => {
+                isDragging = true;
+                updateSlider(e.touches[0].clientX);
+            }, { passive: true });
+
+            slider.addEventListener('touchmove', (e) => {
+                if (isDragging) {
+                    updateSlider(e.touches[0].clientX);
+                }
+            }, { passive: true });
+
+            slider.addEventListener('touchend', () => {
+                isDragging = false;
+            });
+        });
+    </script>
+</body>
+</html>

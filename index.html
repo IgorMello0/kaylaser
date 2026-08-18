@@ -226,63 +226,74 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Card 1 - Axilas -->
-                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white">
+                <!-- Card 1 - Remoção de Tatuagem -->
+                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white flex flex-col">
                     <div class="ba-slider relative w-full h-[420px] overflow-hidden cursor-col-resize select-none" data-slider="1">
-                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Antes</span>
-                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Depois</span>
-                        <!-- Before -->
-                        <div class="absolute inset-0 z-10" style="background: linear-gradient(180deg, #c9a89e 0%, #d4a99c 40%, #c89b90 70%, #b8877c 100%);"></div>
-                        <!-- After (clipped) -->
-                        <div class="ba-after absolute inset-0 z-20" style="background: linear-gradient(180deg, #e8d5cf 0%, #f0ddd6 40%, #eddad4 70%, #e5cfc8 100%); clip-path: inset(0 0 0 50%);"></div>
+                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Antes</span>
+                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Depois (Laser)</span>
+                        
+                        <!-- Before (Tatuagem Antes) -->
+                        <div class="absolute inset-0 z-10" style="background-image: url('assets/Tatuagem antes.jpeg'); background-size: cover; background-position: center;"></div>
+                        <!-- After (Tatuagem Depois) -->
+                        <div class="ba-after absolute inset-0 z-20" style="background-image: url('assets/tatuagem depois.jpeg'); background-size: cover; background-position: center; clip-path: inset(0 0 0 50%);"></div>
+                        
                         <!-- Slider handle -->
                         <div class="ba-handle absolute top-0 bottom-0 z-30 flex items-center" style="left: 50%;">
-                            <div class="w-0.5 h-full bg-white/80"></div>
+                            <div class="w-0.5 h-full bg-white/80 shadow-[0_0_5px_rgba(0,0,0,0.5)]"></div>
                             <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center border-2 border-kay-detail/30">
                                 <svg class="w-5 h-5 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
                             </div>
                         </div>
                     </div>
-                    <div class="p-4 text-center">
-                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">Axilas</span>
+                    <div class="p-5 text-center flex-grow flex flex-col justify-center">
+                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full inline-block mb-3 mx-auto">Remoção de Tatuagem</span>
+                        <p class="text-xs text-gray-500 font-light px-2">Laser Nd:YAG 1064nm — Fragmentação e clareamento do pigmento</p>
                     </div>
                 </div>
 
-                <!-- Card 2 - Pernas -->
-                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white">
+                <!-- Card 2 - Renovação Cutânea e Melasma -->
+                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white flex flex-col">
                     <div class="ba-slider relative w-full h-[420px] overflow-hidden cursor-col-resize select-none" data-slider="2">
-                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Antes</span>
-                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Depois</span>
-                        <div class="absolute inset-0 z-10" style="background: linear-gradient(180deg, #c4968c 0%, #d1a396 40%, #cfa092 70%, #c09080 100%);"></div>
-                        <div class="ba-after absolute inset-0 z-20" style="background: linear-gradient(180deg, #eedcd6 0%, #f5e4de 40%, #f2dfda 70%, #ebd5ce 100%); clip-path: inset(0 0 0 50%);"></div>
+                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Antes</span>
+                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Depois</span>
+                        
+                        <!-- Before (Despigmentação Antes) -->
+                        <div class="absolute inset-0 z-10" style="background-image: url('assets/despigmentacao antes.jpeg'); background-size: cover; background-position: center;"></div>
+                        <!-- After (Despigmentação Depois) -->
+                        <div class="ba-after absolute inset-0 z-20" style="background-image: url('assets/despigmentacao depois.jpeg'); background-size: cover; background-position: center; clip-path: inset(0 0 0 50%);"></div>
+                        
                         <div class="ba-handle absolute top-0 bottom-0 z-30 flex items-center" style="left: 50%;">
-                            <div class="w-0.5 h-full bg-white/80"></div>
+                            <div class="w-0.5 h-full bg-white/80 shadow-[0_0_5px_rgba(0,0,0,0.5)]"></div>
                             <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center border-2 border-kay-detail/30">
                                 <svg class="w-5 h-5 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
                             </div>
                         </div>
                     </div>
-                    <div class="p-4 text-center">
-                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">Pernas</span>
+                    <div class="p-5 text-center flex-grow flex flex-col justify-center">
+                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full inline-block mb-3 mx-auto">Despigmentação</span>
+                        <p class="text-xs text-gray-500 font-light px-2">Remoção a laser segura e eficaz de micropigmentação</p>
                     </div>
                 </div>
 
-                <!-- Card 3 - Buço -->
-                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white">
+                <!-- Card 3 - Depilação a Laser -->
+                <div class="rounded-3xl overflow-hidden shadow-lg border border-kay-detail/20 bg-white flex flex-col">
                     <div class="ba-slider relative w-full h-[420px] overflow-hidden cursor-col-resize select-none" data-slider="3">
-                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Antes</span>
-                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Depois</span>
-                        <div class="absolute inset-0 z-10" style="background: linear-gradient(180deg, #c7a199 0%, #d5a89e 40%, #d0a295 70%, #bf9184 100%);"></div>
-                        <div class="ba-after absolute inset-0 z-20" style="background: linear-gradient(180deg, #ecdad4 0%, #f3e1db 40%, #f0ddd8 70%, #e9d3cc 100%); clip-path: inset(0 0 0 50%);"></div>
+                        <span class="absolute top-4 left-4 z-30 bg-kay-text/80 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Antes</span>
+                        <span class="absolute top-4 right-4 z-30 bg-kay-detail text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Depois</span>
+                        
+                        <div class="absolute inset-0 z-10" style="background-image: url('assets/depilacao antes.jpeg'); background-size: cover; background-position: center;"></div>
+                        <div class="ba-after absolute inset-0 z-20" style="background-image: url('assets/depilacao depois.jpeg'); background-size: cover; background-position: center; clip-path: inset(0 0 0 50%);"></div>
+                        
                         <div class="ba-handle absolute top-0 bottom-0 z-30 flex items-center" style="left: 50%;">
-                            <div class="w-0.5 h-full bg-white/80"></div>
+                            <div class="w-0.5 h-full bg-white/80 shadow-[0_0_5px_rgba(0,0,0,0.5)]"></div>
                             <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center border-2 border-kay-detail/30">
                                 <svg class="w-5 h-5 text-kay-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
                             </div>
                         </div>
                     </div>
-                    <div class="p-4 text-center">
-                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">Buço</span>
+                    <div class="p-5 text-center flex-grow flex flex-col justify-center">
+                        <span class="bg-kay-detail/15 text-kay-text text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full inline-block mb-3 mx-auto">Depilação a Laser</span>
+                        <p class="text-xs text-gray-500 font-light px-2">Soprano Ice Triple Wavelength — Eliminação duradoura dos pelos</p>
                     </div>
                 </div>
             </div>
